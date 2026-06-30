@@ -385,7 +385,10 @@
 
 <!-- ── Hero ── -->
 <div class="hero">
-  <div class="venue-badge">ICML 2026 &nbsp;·&nbsp; Seoul, South Korea</div>
+  <div style="display:flex;gap:10px;justify-content:center;margin-bottom:22px;">
+    <span class="venue-badge" style="margin-bottom:0;">ICML 2026 &nbsp;·&nbsp; Seoul, South Korea</span>
+    <span class="venue-badge" style="margin-bottom:0;background:linear-gradient(135deg,#D97706,#F59E0B);">&#11088; Oral Presentation &nbsp;·&nbsp; Top 0.7%</span>
+  </div>
   <h1>Geometric Flow Grounding: A Unified Manifold Decoupling Framework for Dynamics Discovery and Verification</h1>
 
   <p class="authors">
@@ -447,7 +450,7 @@
 
     <!-- Teaser Figure 1 -->
     <figure class="figure" style="margin-top: 40px;">
-      <img src="static/images/fig_p2_i0.jpeg" alt="GFG intuition and applications" />
+      <img src="static/images/fig1_intro.png" alt="GFG intuition and applications" />
       <figcaption>
         <strong>Figure 1.</strong> <em>Geometric Intuition and Applications of GFG.</em>
         (a) Standard dynamic models suffer from two critical failures: integration error (off-manifold drift during rollout)
@@ -470,7 +473,7 @@
 
     <!-- Figure 2 -->
     <figure class="figure">
-      <img src="static/images/fig_p3_i0.jpeg" alt="GFG framework overview" />
+      <img src="static/images/fig2_framework.png" alt="GFG framework overview" />
       <figcaption>
         <strong>Figure 2.</strong> <em>Overview of the GFG Framework.</em>
         A dual-stream architecture explicitly disentangles spatial topology from temporal dynamics.
@@ -559,7 +562,10 @@
     </p>
 
     <figure class="figure">
-      <img src="static/images/fig3_ode.png" alt="ODE discovery results" style="max-width: 760px;" />
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:800px;margin:0 auto;">
+        <img src="static/images/fig3a_ode_data.png" alt="ODE dataset visualization" style="width:100%;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,0.10);border:1px solid var(--border);" />
+        <img src="static/images/fig3b_ode_traj.png" alt="ODE trajectory comparison" style="width:100%;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,0.10);border:1px solid var(--border);" />
+      </div>
       <figcaption>
         <strong>Figure 3.</strong> <em>Dynamics Discovery on the Circular Motion System.</em>
         (a) Sparsely sampled states with non-uniform time gaps. (b) Rollout of x₁(t): GFG closely
@@ -608,7 +614,7 @@
     <div class="result-row">
       <div class="result-fig">
         <figure class="figure" style="margin: 0;">
-          <img src="static/images/fig_p7_i0.jpeg" alt="RNA velocity on Mouse Brain" />
+          <img src="static/images/fig4_rna_vis.png" alt="RNA velocity on Mouse Brain" />
           <figcaption style="margin-top:8px;">
             <strong>Figure 4.</strong> RNA velocity on Mouse Brain.
             Red ellipses highlight spurious V-SVZ→Upper Layer transitions in baselines.
@@ -618,7 +624,7 @@
       </div>
       <div class="result-fig">
         <figure class="figure" style="margin: 0;">
-          <img src="static/images/fig_p7_i1.jpeg" alt="Spatial disentanglement on Mouse Brain" />
+          <img src="static/images/fig5_umap.png" alt="Spatial disentanglement on Mouse Brain" />
           <figcaption style="margin-top:8px;">
             <strong>Figure 5.</strong> Spatial disentanglement.
             GFG autonomously separates competing cell fates into orthogonal flows —
@@ -678,7 +684,7 @@
     </p>
 
     <figure class="figure">
-      <img src="static/images/fig6_video.png" alt="Geometric consistency analysis" style="max-width: 480px;" />
+      <img src="static/images/fig6_video_dist.png" alt="Geometric consistency analysis" style="max-width: 480px;" />
       <figcaption>
         <strong>Figure 6.</strong> <em>Geometric Consistency Analysis.</em>
         Real videos align with the predicted manifold flow, while generated content shows a sharp
